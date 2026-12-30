@@ -1,0 +1,126 @@
+{
+  "boxscore": {
+    "players": [
+      {
+        "team": {
+          "abbreviation": "MIA"
+        },
+        "statistics": [
+          {
+            "names": [
+              "MIN",
+              "PTS",
+              "FG",
+              "3PT",
+              "FT",
+              "REB",
+              "AST",
+              "TO",
+              "STL",
+              "BLK",
+              "OREB",
+              "DREB",
+              "PF",
+              "+/-"
+            ],
+            "athletes": [
+              {
+                "didNotPlay": true,
+                "athlete": {
+                  "id": "3899664",
+                  "displayName": "Simone Fontecchio",
+                  "jersey": "0"
+                },
+                "stats": []
+              },
+              {
+                "didNotPlay": false,
+                "athlete": {
+                  "id": "4431772",
+                  "displayName": "Myron Gardner",
+                  "jersey": "15"
+                },
+                "stats": [
+                  "26",
+                  "17",
+                  "5-9",
+                  "5-9",
+                  "2-2",
+                  "7",
+                  "1",
+                  "2",
+                  "3",
+                  "0",
+                  "1",
+                  "6",
+                  "5",
+                  "+1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "team": {
+          "abbreviation": "DAL"
+        },
+        "statistics": [
+          {
+            "names": [
+              "MIN",
+              "PTS",
+              "FG",
+              "3PT",
+              "FT",
+              "REB",
+              "AST",
+              "TO",
+              "STL",
+              "BLK",
+              "OREB",
+              "DREB",
+              "PF",
+              "+/-"
+            ],
+            "athletes": [
+              {
+                "didNotPlay": true,
+                "athlete": {
+                  "id": "5148538",
+                  "displayName": "Tarik Biberovic",
+                  "jersey": "13"
+                },
+                "stats": []
+              },
+              {
+                "didNotPlay": false,
+                "athlete": {
+                  "id": "5041939",
+                  "displayName": "Cooper Flagg",
+                  "jersey": "32"
+                },
+                "stats": [
+                  "37",
+                  "39",
+                  "13-29",
+                  "5-8",
+                  "8-8",
+                  "11",
+                  "10",
+                  "0",
+                  "3",
+                  "3",
+                  "3",
+                  "8",
+                  "3",
+                  "+24"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

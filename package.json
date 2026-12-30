@@ -1,0 +1,44 @@
+{
+  "name": "hoopside",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HoopSide: basketball scores and an agent that answers with interfaces, built with Vite+, Google ADK, AG-UI, A2UI, CopilotKit and TanStack Start.",
+  "keywords": [
+    "a2ui",
+    "ag-ui",
+    "copilotkit",
+    "google-adk",
+    "shadcn",
+    "tanstack",
+    "typescript",
+    "vite-plus"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vp run @hoopside/client#dev",
+    "build": "vp run @hoopside/client#build",
+    "start": "vp run @hoopside/client#start",
+    "check": "vp check && pnpm lint:boundaries",
+    "fix": "vp check --fix",
+    "lint:boundaries": "depcruise --config .dependency-cruiser.mjs --output-type err-long packages/league packages/stats packages/surfaces packages/espn packages/agent packages/client",
+    "lint:actions": "scripts/lint-actions.sh",
+    "test": "vp run -r test:unit && pnpm test:tooling",
+    "check:espn": "vp run @hoopside/espn#test:live",
+    "test:tooling": "vp test run",
+    "test:e2e": "vp run @hoopside/client#test:e2e",
+    "ready": "pnpm check && pnpm test && pnpm build && pnpm test:e2e",
+    "prepare": "vp config --no-agent"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "catalog:",
+    "@commitlint/config-conventional": "catalog:",
+    "dependency-cruiser": "^18.7.2",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.14.0"
+}

@@ -1,0 +1,2123 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "year": 2027
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401910195",
+      "date": "2026-12-27T20:30Z",
+      "name": "Oklahoma City Thunder at Houston Rockets",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "102",
+              "team": {
+                "id": "10",
+                "abbreviation": "HOU",
+                "displayName": "Houston Rockets"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "22-9"
+                },
+                {
+                  "type": "home",
+                  "summary": "14-3"
+                },
+                {
+                  "type": "road",
+                  "summary": "8-6"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "36",
+                      "athlete": {
+                        "id": "4871144",
+                        "displayName": "Alperen Sengun",
+                        "jersey": "28"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "18",
+                      "athlete": {
+                        "id": "4871144",
+                        "displayName": "Alperen Sengun",
+                        "jersey": "28"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "athlete": {
+                        "id": "2991230",
+                        "displayName": "Fred VanVleet",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "36 PTS, 18 REB",
+                      "athlete": {
+                        "id": "4871144",
+                        "displayName": "Alperen Sengun",
+                        "jersey": "28"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "119",
+              "team": {
+                "id": "25",
+                "abbreviation": "OKC",
+                "displayName": "Oklahoma City Thunder"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "18-14"
+                },
+                {
+                  "type": "home",
+                  "summary": "8-5"
+                },
+                {
+                  "type": "road",
+                  "summary": "10-9"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "29",
+                      "athlete": {
+                        "id": "4683778",
+                        "displayName": "Jared McCain",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "4432185",
+                        "displayName": "Micah Peavy",
+                        "jersey": "16"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "5241364",
+                        "displayName": "Bennett Stirtz",
+                        "jersey": "14"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "29 PTS",
+                      "athlete": {
+                        "id": "4683778",
+                        "displayName": "Jared McCain",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910196",
+      "date": "2026-12-27T23:00Z",
+      "name": "Washington Wizards at Cleveland Cavaliers",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "123",
+              "team": {
+                "id": "5",
+                "abbreviation": "CLE",
+                "displayName": "Cleveland Cavaliers"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "15-17"
+                },
+                {
+                  "type": "home",
+                  "summary": "10-8"
+                },
+                {
+                  "type": "road",
+                  "summary": "5-9"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "34",
+                      "athlete": {
+                        "id": "3908809",
+                        "displayName": "Donovan Mitchell",
+                        "jersey": "45"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "athlete": {
+                        "id": "4066328",
+                        "displayName": "Jarrett Allen",
+                        "jersey": "31"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "3992",
+                        "displayName": "James Harden",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "34 PTS",
+                      "athlete": {
+                        "id": "3908809",
+                        "displayName": "Donovan Mitchell",
+                        "jersey": "45"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "104",
+              "team": {
+                "id": "27",
+                "abbreviation": "WSH",
+                "displayName": "Washington Wizards"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "12-21"
+                },
+                {
+                  "type": "home",
+                  "summary": "7-9"
+                },
+                {
+                  "type": "road",
+                  "summary": "5-12"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "24",
+                      "athlete": {
+                        "id": "4277905",
+                        "displayName": "Trae Young",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "athlete": {
+                        "id": "6583",
+                        "displayName": "Anthony Davis",
+                        "jersey": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "13",
+                      "athlete": {
+                        "id": "4277905",
+                        "displayName": "Trae Young",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "24 PTS, 13 AST",
+                      "athlete": {
+                        "id": "4277905",
+                        "displayName": "Trae Young",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910197",
+      "date": "2026-12-27T23:00Z",
+      "name": "Charlotte Hornets at Miami Heat",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "123",
+              "team": {
+                "id": "14",
+                "abbreviation": "MIA",
+                "displayName": "Miami Heat"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "20-12"
+                },
+                {
+                  "type": "home",
+                  "summary": "13-5"
+                },
+                {
+                  "type": "road",
+                  "summary": "7-7"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "27",
+                      "athlete": {
+                        "id": "3032977",
+                        "displayName": "Giannis Antetokounmpo",
+                        "jersey": "7"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "athlete": {
+                        "id": "3032977",
+                        "displayName": "Giannis Antetokounmpo",
+                        "jersey": "7"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "4066261",
+                        "displayName": "Bam Adebayo",
+                        "jersey": "13"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "26 PTS, 10 REB, 6 AST",
+                      "athlete": {
+                        "id": "4066261",
+                        "displayName": "Bam Adebayo",
+                        "jersey": "13"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "129",
+              "team": {
+                "id": "30",
+                "abbreviation": "CHA",
+                "displayName": "Charlotte Hornets"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "13-18"
+                },
+                {
+                  "type": "home",
+                  "summary": "8-9"
+                },
+                {
+                  "type": "road",
+                  "summary": "5-9"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "33",
+                      "athlete": {
+                        "id": "4433287",
+                        "displayName": "Brandon Miller",
+                        "jersey": "24"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "5281370",
+                        "displayName": "Hannes Steinbach",
+                        "jersey": "22"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "3032979",
+                        "displayName": "Dennis Schroder",
+                        "jersey": "17"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "33 PTS",
+                      "athlete": {
+                        "id": "4433287",
+                        "displayName": "Brandon Miller",
+                        "jersey": "24"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910198",
+      "date": "2026-12-27T23:00Z",
+      "name": "Brooklyn Nets at New York Knicks",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "115",
+              "team": {
+                "id": "18",
+                "abbreviation": "NY",
+                "displayName": "New York Knicks"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "16-16"
+                },
+                {
+                  "type": "home",
+                  "summary": "8-8"
+                },
+                {
+                  "type": "road",
+                  "summary": "8-8"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "27",
+                      "athlete": {
+                        "id": "3934672",
+                        "displayName": "Jalen Brunson",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "13",
+                      "athlete": {
+                        "id": "3136195",
+                        "displayName": "Karl-Anthony Towns",
+                        "jersey": "32"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "3934672",
+                        "displayName": "Jalen Brunson",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "24 PTS, 13 REB",
+                      "athlete": {
+                        "id": "3136195",
+                        "displayName": "Karl-Anthony Towns",
+                        "jersey": "32"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "106",
+              "team": {
+                "id": "17",
+                "abbreviation": "BKN",
+                "displayName": "Brooklyn Nets"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "12-20"
+                },
+                {
+                  "type": "home",
+                  "summary": "5-11"
+                },
+                {
+                  "type": "road",
+                  "summary": "7-9"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "23",
+                      "athlete": {
+                        "id": "3064514",
+                        "displayName": "Julius Randle",
+                        "jersey": "30"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "4432194",
+                        "displayName": "Day'Ron Sharpe",
+                        "jersey": "20"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "4432194",
+                        "displayName": "Day'Ron Sharpe",
+                        "jersey": "20"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "11 PTS, 8 REB, 6 AST",
+                      "athlete": {
+                        "id": "4432194",
+                        "displayName": "Day'Ron Sharpe",
+                        "jersey": "20"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910199",
+      "date": "2026-12-27T23:00Z",
+      "name": "Milwaukee Bucks at Orlando Magic",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "113",
+              "team": {
+                "id": "19",
+                "abbreviation": "ORL",
+                "displayName": "Orlando Magic"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "17-14"
+                },
+                {
+                  "type": "home",
+                  "summary": "5-9"
+                },
+                {
+                  "type": "road",
+                  "summary": "12-5"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "27",
+                      "athlete": {
+                        "id": "4397140",
+                        "displayName": "Kevin Porter Jr.",
+                        "jersey": "7"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "4397140",
+                        "displayName": "Kevin Porter Jr.",
+                        "jersey": "7"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "4277847",
+                        "displayName": "Wendell Carter Jr.",
+                        "jersey": "34"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "27 PTS, 8 REB",
+                      "athlete": {
+                        "id": "4397140",
+                        "displayName": "Kevin Porter Jr.",
+                        "jersey": "7"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "92",
+              "team": {
+                "id": "15",
+                "abbreviation": "MIL",
+                "displayName": "Milwaukee Bucks"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "5-28"
+                },
+                {
+                  "type": "home",
+                  "summary": "4-13"
+                },
+                {
+                  "type": "road",
+                  "summary": "1-15"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "16",
+                      "athlete": {
+                        "id": "5105623",
+                        "displayName": "Kel'el Ware",
+                        "jersey": "9"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "5105623",
+                        "displayName": "Kel'el Ware",
+                        "jersey": "9"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "5214640",
+                        "displayName": "Kasparas Jakucionis",
+                        "jersey": "25"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "16 PTS, 6 AST, 5 STL",
+                      "athlete": {
+                        "id": "5214640",
+                        "displayName": "Kasparas Jakucionis",
+                        "jersey": "25"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910200",
+      "date": "2026-12-27T23:00Z",
+      "name": "Utah Jazz at Sacramento Kings",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "117",
+              "team": {
+                "id": "23",
+                "abbreviation": "SAC",
+                "displayName": "Sacramento Kings"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "4-26"
+                },
+                {
+                  "type": "home",
+                  "summary": "2-15"
+                },
+                {
+                  "type": "road",
+                  "summary": "2-11"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "37",
+                      "athlete": {
+                        "id": "5142620",
+                        "displayName": "Darius Acuff Jr.",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "12",
+                      "athlete": {
+                        "id": "3155942",
+                        "displayName": "Domantas Sabonis",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "3155942",
+                        "displayName": "Domantas Sabonis",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "25 PTS, 12 REB, 7 AST",
+                      "athlete": {
+                        "id": "3155942",
+                        "displayName": "Domantas Sabonis",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "122",
+              "team": {
+                "id": "26",
+                "abbreviation": "UTAH",
+                "displayName": "Utah Jazz"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "9-24"
+                },
+                {
+                  "type": "home",
+                  "summary": "3-13"
+                },
+                {
+                  "type": "road",
+                  "summary": "6-11"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "25",
+                      "athlete": {
+                        "id": "4066336",
+                        "displayName": "Lauri Markkanen",
+                        "jersey": "23"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "4277961",
+                        "displayName": "Jaren Jackson Jr.",
+                        "jersey": "20"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "14",
+                      "athlete": {
+                        "id": "4433627",
+                        "displayName": "Keyonte George",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "25 PTS",
+                      "athlete": {
+                        "id": "4066336",
+                        "displayName": "Lauri Markkanen",
+                        "jersey": "23"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910201",
+      "date": "2026-12-28T00:00Z",
+      "name": "Portland Trail Blazers at Detroit Pistons",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "104",
+              "team": {
+                "id": "8",
+                "abbreviation": "DET",
+                "displayName": "Detroit Pistons"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "19-13"
+                },
+                {
+                  "type": "home",
+                  "summary": "8-7"
+                },
+                {
+                  "type": "road",
+                  "summary": "11-6"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "19",
+                      "athlete": {
+                        "id": "4066372",
+                        "displayName": "Kevin Huerter",
+                        "jersey": "27"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "15",
+                      "athlete": {
+                        "id": "4684742",
+                        "displayName": "Ausar Thompson",
+                        "jersey": "9"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "9",
+                      "athlete": {
+                        "id": "4684742",
+                        "displayName": "Ausar Thompson",
+                        "jersey": "9"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "19 PTS, 6 REB",
+                      "athlete": {
+                        "id": "4066372",
+                        "displayName": "Kevin Huerter",
+                        "jersey": "27"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "97",
+              "team": {
+                "id": "22",
+                "abbreviation": "POR",
+                "displayName": "Portland Trail Blazers"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "17-15"
+                },
+                {
+                  "type": "home",
+                  "summary": "7-6"
+                },
+                {
+                  "type": "road",
+                  "summary": "10-9"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "24",
+                      "athlete": {
+                        "id": "4431736",
+                        "displayName": "Toumani Camara",
+                        "jersey": "33"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "4431736",
+                        "displayName": "Toumani Camara",
+                        "jersey": "33"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "4279888",
+                        "displayName": "Ja Morant",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "24 PTS, 11 REB",
+                      "athlete": {
+                        "id": "4431736",
+                        "displayName": "Toumani Camara",
+                        "jersey": "33"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910202",
+      "date": "2026-12-28T00:00Z",
+      "name": "Atlanta Hawks at San Antonio Spurs",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "132",
+              "team": {
+                "id": "24",
+                "abbreviation": "SA",
+                "displayName": "San Antonio Spurs"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "28-6"
+                },
+                {
+                  "type": "home",
+                  "summary": "13-4"
+                },
+                {
+                  "type": "road",
+                  "summary": "15-2"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "26",
+                      "athlete": {
+                        "id": "5037871",
+                        "displayName": "Dylan Harper",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "9",
+                      "athlete": {
+                        "id": "5105809",
+                        "displayName": "Tarris Reed Jr.",
+                        "jersey": "10"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "5037871",
+                        "displayName": "Dylan Harper",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "26 PTS, 8 AST, 3 STL",
+                      "athlete": {
+                        "id": "5037871",
+                        "displayName": "Dylan Harper",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "96",
+              "team": {
+                "id": "1",
+                "abbreviation": "ATL",
+                "displayName": "Atlanta Hawks"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "18-13"
+                },
+                {
+                  "type": "home",
+                  "summary": "8-7"
+                },
+                {
+                  "type": "road",
+                  "summary": "10-6"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "16",
+                      "athlete": {
+                        "id": "4431714",
+                        "displayName": "Jalen Wilson",
+                        "jersey": "22"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "athlete": {
+                        "id": "5106262",
+                        "displayName": "Zuby Ejiofor",
+                        "jersey": "20"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "athlete": {
+                        "id": "5149077",
+                        "displayName": "Kingston Flemings",
+                        "jersey": "4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "12 PTS, 9 REB",
+                      "athlete": {
+                        "id": "4431680",
+                        "displayName": "Onyeka Okongwu",
+                        "jersey": "17"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910203",
+      "date": "2026-12-28T01:00Z",
+      "name": "Indiana Pacers at Denver Nuggets",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "125",
+              "team": {
+                "id": "7",
+                "abbreviation": "DEN",
+                "displayName": "Denver Nuggets"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "18-12"
+                },
+                {
+                  "type": "home",
+                  "summary": "6-6"
+                },
+                {
+                  "type": "road",
+                  "summary": "12-6"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "38",
+                      "athlete": {
+                        "id": "3936299",
+                        "displayName": "Jamal Murray",
+                        "jersey": "27"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "2991139",
+                        "displayName": "Kris Dunn",
+                        "jersey": "22"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "12",
+                      "athlete": {
+                        "id": "3112335",
+                        "displayName": "Nikola Jokic",
+                        "jersey": "15"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "38 PTS",
+                      "athlete": {
+                        "id": "3936299",
+                        "displayName": "Jamal Murray",
+                        "jersey": "27"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "102",
+              "team": {
+                "id": "11",
+                "abbreviation": "IND",
+                "displayName": "Indiana Pacers"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "14-18"
+                },
+                {
+                  "type": "home",
+                  "summary": "6-8"
+                },
+                {
+                  "type": "road",
+                  "summary": "8-10"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "21",
+                      "athlete": {
+                        "id": "4065731",
+                        "displayName": "Jay Huff",
+                        "jersey": "32"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "4017837",
+                        "displayName": "Ivica Zubac",
+                        "jersey": "40"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "4395712",
+                        "displayName": "Andrew Nembhard",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "21 PTS",
+                      "athlete": {
+                        "id": "4065731",
+                        "displayName": "Jay Huff",
+                        "jersey": "32"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910204",
+      "date": "2026-12-28T01:30Z",
+      "name": "Minnesota Timberwolves at Golden State Warriors",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "105",
+              "team": {
+                "id": "9",
+                "abbreviation": "GS",
+                "displayName": "Golden State Warriors"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "16-16"
+                },
+                {
+                  "type": "home",
+                  "summary": "11-4"
+                },
+                {
+                  "type": "road",
+                  "summary": "5-12"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "28",
+                      "athlete": {
+                        "id": "5175737",
+                        "displayName": "Yaxel Lendeborg",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "5175737",
+                        "displayName": "Yaxel Lendeborg",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "athlete": {
+                        "id": "5175737",
+                        "displayName": "Yaxel Lendeborg",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "28 PTS, 11 REB",
+                      "athlete": {
+                        "id": "5175737",
+                        "displayName": "Yaxel Lendeborg",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "104",
+              "team": {
+                "id": "16",
+                "abbreviation": "MIN",
+                "displayName": "Minnesota Timberwolves"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "21-12"
+                },
+                {
+                  "type": "home",
+                  "summary": "10-8"
+                },
+                {
+                  "type": "road",
+                  "summary": "11-4"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "22",
+                      "athlete": {
+                        "id": "4431671",
+                        "displayName": "Jaden McDaniels",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "14",
+                      "athlete": {
+                        "id": "3032976",
+                        "displayName": "Rudy Gobert",
+                        "jersey": "27"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "4432816",
+                        "displayName": "LaMelo Ball",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "22 PTS",
+                      "athlete": {
+                        "id": "4431671",
+                        "displayName": "Jaden McDaniels",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910205",
+      "date": "2026-12-28T02:00Z",
+      "name": "Philadelphia 76ers at LA Clippers",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "117",
+              "team": {
+                "id": "12",
+                "abbreviation": "LAC",
+                "displayName": "LA Clippers"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "6-25"
+                },
+                {
+                  "type": "home",
+                  "summary": "5-11"
+                },
+                {
+                  "type": "road",
+                  "summary": "1-14"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "21",
+                      "athlete": {
+                        "id": "3448",
+                        "displayName": "Brook Lopez",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "9",
+                      "athlete": {
+                        "id": "3448",
+                        "displayName": "Brook Lopez",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "3064290",
+                        "displayName": "Aaron Gordon",
+                        "jersey": "32"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "21 PTS, 9 REB",
+                      "athlete": {
+                        "id": "3448",
+                        "displayName": "Brook Lopez",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "119",
+              "team": {
+                "id": "20",
+                "abbreviation": "PHI",
+                "displayName": "Philadelphia 76ers"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "21-11"
+                },
+                {
+                  "type": "home",
+                  "summary": "11-6"
+                },
+                {
+                  "type": "road",
+                  "summary": "10-5"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "39",
+                      "athlete": {
+                        "id": "4431678",
+                        "displayName": "Tyrese Maxey",
+                        "jersey": "0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "athlete": {
+                        "id": "3059318",
+                        "displayName": "Joel Embiid",
+                        "jersey": "21"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "4431678",
+                        "displayName": "Tyrese Maxey",
+                        "jersey": "0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "39 PTS, 8 AST, 3 STL",
+                      "athlete": {
+                        "id": "4431678",
+                        "displayName": "Tyrese Maxey",
+                        "jersey": "0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910206",
+      "date": "2026-12-28T02:00Z",
+      "name": "Memphis Grizzlies at Los Angeles Lakers",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "110",
+              "team": {
+                "id": "13",
+                "abbreviation": "LAL",
+                "displayName": "Los Angeles Lakers"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "24-8"
+                },
+                {
+                  "type": "home",
+                  "summary": "11-5"
+                },
+                {
+                  "type": "road",
+                  "summary": "13-3"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "40",
+                      "athlete": {
+                        "id": "4066457",
+                        "displayName": "Austin Reaves",
+                        "jersey": "15"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "4433136",
+                        "displayName": "Walker Kessler",
+                        "jersey": "14"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "9",
+                      "athlete": {
+                        "id": "4066457",
+                        "displayName": "Austin Reaves",
+                        "jersey": "15"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "40 PTS, 9 AST",
+                      "athlete": {
+                        "id": "4066457",
+                        "displayName": "Austin Reaves",
+                        "jersey": "15"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "98",
+              "team": {
+                "id": "29",
+                "abbreviation": "MEM",
+                "displayName": "Memphis Grizzlies"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "22-12"
+                },
+                {
+                  "type": "home",
+                  "summary": "9-8"
+                },
+                {
+                  "type": "road",
+                  "summary": "13-4"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "16",
+                      "athlete": {
+                        "id": "4903027",
+                        "displayName": "Cedric Coward",
+                        "jersey": "23"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "4600663",
+                        "displayName": "Zach Edey",
+                        "jersey": "14"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "athlete": {
+                        "id": "4433083",
+                        "displayName": "Cam Spencer",
+                        "jersey": "24"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "12 PTS, 11 REB, 3 BLK",
+                      "athlete": {
+                        "id": "4600663",
+                        "displayName": "Zach Edey",
+                        "jersey": "14"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@hoopside/stats",
+  "private": true,
+  "description": "Pure questions over the league: leaders, comparisons, closest games, best nights.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test:unit": "vp test run"
+  },
+  "dependencies": {
+    "@hoopside/league": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

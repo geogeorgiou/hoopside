@@ -1,0 +1,35 @@
+packages:
+  - packages/*
+
+catalogMode: prefer
+
+catalog:
+  '@commitlint/cli': ^20.5.3
+  '@commitlint/config-conventional': ^20.5.3
+  '@types/node': ^24.5.2
+  cn: ^0.5.2
+  react-day-picker: ^10.0.3
+  # dependency-cruiser reads types through the TypeScript 6 compiler API.
+  typescript: ^6.0.3
+  # Vite+ brings its own build of Vite; the override makes plugins use it too.
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+  vite-plus: 1.12.0
+  # A2UI's web core and CopilotKit's renderer are built on Zod 3, and a schema
+  # handed to them has to come from the same major. Our packages follow suit.
+  zod: ^3.25.76
+  # Google ADK takes tool parameters in Zod 4, so only the agent's tools use it.
+  zod4: npm:zod@^4.6.7
+
+overrides:
+  vite@*: 'catalog:'
+
+# Only packages that have been public for two days.
+minimumReleaseAge: 2880
+
+# None of these install scripts is needed to run or build HoopSide.
+allowBuilds:
+  '@google/genai': false
+  '@scarf/scarf': false
+  cpu-features: false
+  protobufjs: false
+  ssh2: false

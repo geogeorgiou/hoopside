@@ -1,0 +1,500 @@
+[
+  {
+    "id": "2026-12-29-chi-atl",
+    "date": "2026-12-29",
+    "away": {
+      "teamId": "CHI",
+      "score": 111,
+      "record": "13-19",
+      "leader": {
+        "name": "Josh Giddey",
+        "jersey": "3",
+        "points": 15,
+        "rebounds": 11,
+        "assists": 12
+      }
+    },
+    "home": {
+      "teamId": "ATL",
+      "score": 112,
+      "record": "19-13",
+      "leader": {
+        "name": "Dyson Daniels",
+        "jersey": "5",
+        "points": 18,
+        "rebounds": 15,
+        "assists": 7
+      }
+    },
+    "headline": "Hawks hold off Bulls by a single point",
+    "story": "Nickeil Alexander-Walker scored 28 for Atlanta, and Dyson Daniels added 18 points and 15 rebounds.",
+    "featured": 1
+  },
+  {
+    "id": "2026-12-29-lac-ind",
+    "date": "2026-12-29",
+    "away": {
+      "teamId": "LAC",
+      "score": 118,
+      "record": "6-26",
+      "leader": {
+        "name": "Baba Miller",
+        "jersey": "18",
+        "points": 19,
+        "rebounds": 5,
+        "assists": 2
+      }
+    },
+    "home": {
+      "teamId": "IND",
+      "score": 120,
+      "record": "15-18",
+      "leader": {
+        "name": "Pascal Siakam",
+        "jersey": "43",
+        "points": 26,
+        "rebounds": 3,
+        "assists": 3
+      }
+    },
+    "headline": "Pacers erase a 23-point deficit",
+    "story": "Indiana scored 40 in the fourth quarter. Kelly Oubre Jr. hit the winning three."
+  },
+  {
+    "id": "2026-12-29-orl-cha",
+    "date": "2026-12-29",
+    "away": {
+      "teamId": "ORL",
+      "score": 79,
+      "record": "17-15",
+      "leader": {
+        "name": "Kevin Porter Jr.",
+        "jersey": "7",
+        "points": 19,
+        "rebounds": 3,
+        "assists": 4
+      }
+    },
+    "home": {
+      "teamId": "CHA",
+      "score": 102,
+      "record": "14-18",
+      "leader": {
+        "name": "Naz Reid",
+        "jersey": "0",
+        "points": 20,
+        "rebounds": 10,
+        "assists": 5
+      }
+    },
+    "headline": "Hornets make it five in a row",
+    "story": "Charlotte held Orlando to 17 points in the fourth quarter."
+  },
+  {
+    "id": "2026-12-29-mia-dal",
+    "date": "2026-12-29",
+    "away": {
+      "teamId": "MIA",
+      "score": 99,
+      "record": "20-13",
+      "leader": {
+        "name": "Bam Adebayo",
+        "jersey": "13",
+        "points": 17,
+        "rebounds": 6,
+        "assists": 3
+      }
+    },
+    "home": {
+      "teamId": "DAL",
+      "score": 115,
+      "record": "20-11",
+      "leader": {
+        "name": "Cooper Flagg",
+        "jersey": "32",
+        "points": 39,
+        "rebounds": 11,
+        "assists": 10
+      }
+    },
+    "headline": "Flagg’s 39-point triple-double beats Heat",
+    "story": "Cooper Flagg finished with 39 points, 11 rebounds and 10 assists.",
+    "featured": 2
+  },
+  {
+    "id": "2026-12-29-sas-mem",
+    "date": "2026-12-29",
+    "away": {
+      "teamId": "SAS",
+      "score": 123,
+      "record": "29-6",
+      "leader": {
+        "name": "Victor Wembanyama",
+        "jersey": "1",
+        "points": 25,
+        "rebounds": 9,
+        "assists": 4
+      }
+    },
+    "home": {
+      "teamId": "MEM",
+      "score": 104,
+      "record": "22-13",
+      "leader": {
+        "name": "Cedric Coward",
+        "jersey": "23",
+        "points": 19,
+        "rebounds": 6,
+        "assists": 4
+      }
+    },
+    "headline": "Spurs win sixth straight behind Wembanyama",
+    "story": "Victor Wembanyama had 25 points, 9 rebounds and 7 blocks."
+  },
+  {
+    "id": "2026-12-29-mil-okc",
+    "date": "2026-12-29",
+    "away": {
+      "teamId": "MIL",
+      "score": 104,
+      "record": "5-29",
+      "leader": {
+        "name": "Brayden Burries",
+        "jersey": "0",
+        "points": 24,
+        "rebounds": 5,
+        "assists": 4
+      }
+    },
+    "home": {
+      "teamId": "OKC",
+      "score": 116,
+      "record": "19-14",
+      "leader": {
+        "name": "Shai Gilgeous-Alexander",
+        "jersey": "2",
+        "points": 40,
+        "rebounds": 2,
+        "assists": 9
+      }
+    },
+    "headline": "Gilgeous-Alexander scores 40 on Bucks",
+    "story": "Shai Gilgeous-Alexander added 9 assists as the Thunder won by 12.",
+    "featured": 4
+  },
+  {
+    "id": "2026-12-29-bkn-por",
+    "date": "2026-12-29",
+    "away": {
+      "teamId": "BKN",
+      "score": 118,
+      "record": "12-21",
+      "leader": {
+        "name": "Julius Randle",
+        "jersey": "30",
+        "points": 26,
+        "rebounds": 6,
+        "assists": 4
+      }
+    },
+    "home": {
+      "teamId": "POR",
+      "score": 132,
+      "record": "18-15",
+      "leader": {
+        "name": "Deni Avdija",
+        "jersey": "8",
+        "points": 34,
+        "rebounds": 9,
+        "assists": 7
+      }
+    },
+    "headline": "Lillard returns, Avdija leads with 34",
+    "story": "Damian Lillard scored 24 in 26 minutes after missing 14 games."
+  },
+  {
+    "id": "2026-12-29-phi-sac",
+    "date": "2026-12-29",
+    "away": {
+      "teamId": "PHI",
+      "score": 128,
+      "record": "22-11",
+      "leader": {
+        "name": "LeBron James",
+        "jersey": "23",
+        "points": 16,
+        "rebounds": 10,
+        "assists": 11
+      }
+    },
+    "home": {
+      "teamId": "SAC",
+      "score": 85,
+      "record": "4-27",
+      "leader": {
+        "name": "Malik Monk",
+        "jersey": "0",
+        "points": 14,
+        "rebounds": 6,
+        "assists": 8
+      }
+    },
+    "headline": "76ers beat Kings by 43",
+    "story": "LeBron James had 16 points, 10 rebounds and 11 assists in a last game at age 41."
+  },
+  {
+    "id": "2026-12-29-hou-lal",
+    "date": "2026-12-29",
+    "away": {
+      "teamId": "HOU",
+      "score": 113,
+      "record": "22-10",
+      "leader": {
+        "name": "Alperen Sengun",
+        "jersey": "28",
+        "points": 28,
+        "rebounds": 8,
+        "assists": 6
+      }
+    },
+    "home": {
+      "teamId": "LAL",
+      "score": 131,
+      "record": "25-8",
+      "leader": {
+        "name": "Luka Dončić",
+        "jersey": "77",
+        "points": 40,
+        "rebounds": 3,
+        "assists": 10
+      }
+    },
+    "headline": "Dončić returns with 40 as Lakers beat Rockets",
+    "story": "Luka Dončić added 10 assists. Alperen Sengun had 28 for Houston.",
+    "featured": 3
+  },
+  {
+    "id": "2026-12-28-nop-tor",
+    "date": "2026-12-28",
+    "away": {
+      "teamId": "NOP",
+      "score": 95,
+      "record": "8-26"
+    },
+    "home": {
+      "teamId": "TOR",
+      "score": 108,
+      "record": "13-19"
+    }
+  },
+  {
+    "id": "2026-12-28-cle-bos",
+    "date": "2026-12-28",
+    "away": {
+      "teamId": "CLE",
+      "score": 120,
+      "record": "15-18"
+    },
+    "home": {
+      "teamId": "BOS",
+      "score": 134,
+      "record": "24-8"
+    }
+  },
+  {
+    "id": "2026-12-28-gsw-phx",
+    "date": "2026-12-28",
+    "away": {
+      "teamId": "GSW",
+      "score": 107,
+      "record": "16-17"
+    },
+    "home": {
+      "teamId": "PHX",
+      "score": 110,
+      "record": "16-16"
+    }
+  },
+  {
+    "id": "2026-12-28-min-den",
+    "date": "2026-12-28",
+    "away": {
+      "teamId": "MIN",
+      "score": 113,
+      "record": "22-12"
+    },
+    "home": {
+      "teamId": "DEN",
+      "score": 101,
+      "record": "18-13"
+    }
+  },
+  {
+    "id": "2026-12-27-okc-hou",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "OKC",
+      "score": 119,
+      "record": "18-14"
+    },
+    "home": {
+      "teamId": "HOU",
+      "score": 102,
+      "record": "22-9"
+    }
+  },
+  {
+    "id": "2026-12-27-cha-mia",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "CHA",
+      "score": 129,
+      "record": "13-18"
+    },
+    "home": {
+      "teamId": "MIA",
+      "score": 123,
+      "record": "20-12"
+    }
+  },
+  {
+    "id": "2026-12-27-was-cle",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "WAS",
+      "score": 104,
+      "record": "12-21"
+    },
+    "home": {
+      "teamId": "CLE",
+      "score": 123,
+      "record": "15-17"
+    }
+  },
+  {
+    "id": "2026-12-27-bkn-nyk",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "BKN",
+      "score": 106,
+      "record": "12-20"
+    },
+    "home": {
+      "teamId": "NYK",
+      "score": 115,
+      "record": "16-16"
+    }
+  },
+  {
+    "id": "2026-12-27-mil-orl",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "MIL",
+      "score": 92,
+      "record": "5-28"
+    },
+    "home": {
+      "teamId": "ORL",
+      "score": 113,
+      "record": "17-14"
+    }
+  },
+  {
+    "id": "2026-12-27-uta-sac",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "UTA",
+      "score": 122,
+      "record": "9-24"
+    },
+    "home": {
+      "teamId": "SAC",
+      "score": 117,
+      "record": "4-26"
+    }
+  },
+  {
+    "id": "2026-12-27-por-det",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "POR",
+      "score": 97,
+      "record": "17-15"
+    },
+    "home": {
+      "teamId": "DET",
+      "score": 104,
+      "record": "19-13"
+    }
+  },
+  {
+    "id": "2026-12-27-atl-sas",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "ATL",
+      "score": 96,
+      "record": "18-13"
+    },
+    "home": {
+      "teamId": "SAS",
+      "score": 132,
+      "record": "28-6"
+    }
+  },
+  {
+    "id": "2026-12-27-ind-den",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "IND",
+      "score": 102,
+      "record": "14-18"
+    },
+    "home": {
+      "teamId": "DEN",
+      "score": 125,
+      "record": "18-12"
+    }
+  },
+  {
+    "id": "2026-12-27-min-gsw",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "MIN",
+      "score": 104,
+      "record": "21-12"
+    },
+    "home": {
+      "teamId": "GSW",
+      "score": 105,
+      "record": "16-16"
+    }
+  },
+  {
+    "id": "2026-12-27-phi-lac",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "PHI",
+      "score": 119,
+      "record": "21-11"
+    },
+    "home": {
+      "teamId": "LAC",
+      "score": 117,
+      "record": "6-25"
+    }
+  },
+  {
+    "id": "2026-12-27-mem-lal",
+    "date": "2026-12-27",
+    "away": {
+      "teamId": "MEM",
+      "score": 98,
+      "record": "22-12"
+    },
+    "home": {
+      "teamId": "LAL",
+      "score": 110,
+      "record": "24-8"
+    }
+  }
+]

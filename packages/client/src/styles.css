@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/roboto';
+@import '@fontsource-variable/roboto-condensed';
+
+@theme {
+  --font-sans: 'Roboto Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display:
+    'Roboto Condensed Variable', 'Arial Narrow', ui-sans-serif, sans-serif;
+
+  --color-background: #14171c;
+  --color-foreground: #ffffff;
+  --color-card: #1b1f25;
+  --color-card-foreground: #ffffff;
+  --color-primary: #f58a3c;
+  --color-primary-foreground: #14171c;
+  --color-muted: #2c323b;
+  --color-muted-foreground: #aab2bd;
+  --color-accent: #2c323b;
+  --color-accent-foreground: #ffffff;
+  --color-destructive: #ff8a7a;
+  --color-border: #343b45;
+  --color-input: #ffffff;
+  --color-ring: #8cbcff;
+
+  --color-court: #000000;
+  --color-strip: #252a32;
+  --color-link: #8cbcff;
+  --color-edge: #6b7583;
+  --color-rail: #3a414b;
+  --color-bar: #667284;
+
+  --radius-card: 4px;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+
+  button:not(:disabled),
+  a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+@utility fade-in {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: fade-in 240ms ease-out;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.surface-host :has(.a2ui-surface),
+.surface-host .a2ui-surface {
+  display: block;
+  overflow: visible;
+  padding: 0;
+}

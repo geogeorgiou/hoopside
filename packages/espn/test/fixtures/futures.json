@@ -1,0 +1,196 @@
+{
+  "items": [
+    {
+      "name": "NBA - Winner",
+      "futures": [
+        {
+          "provider": {
+            "name": "DraftKings"
+          },
+          "books": [
+            {
+              "value": "+235",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/24?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+640",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/2?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+900",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/10?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+1000",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/20?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+1100",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/16?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+1300",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/18?lang=en&region=us"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NBA - Eastern Conference - Winner",
+      "futures": [
+        {
+          "provider": {
+            "name": "DraftKings"
+          },
+          "books": [
+            {
+              "value": "+245",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/2?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+395",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/20?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+450",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/18?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+700",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/8?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+770",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/14?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+1400",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/28?lang=en&region=us"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NBA - Western Conference - Winner",
+      "futures": [
+        {
+          "provider": {
+            "name": "DraftKings"
+          },
+          "books": [
+            {
+              "value": "+130",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/24?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+480",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/10?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+600",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/16?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+900",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/13?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+1000",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/25?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+1100",
+              "team": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/teams/9?lang=en&region=us"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NBA - Regular Season MVP",
+      "futures": [
+        {
+          "provider": {
+            "name": "DraftKings"
+          },
+          "books": [
+            {
+              "value": "-290",
+              "athlete": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/5104157?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+330",
+              "athlete": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3945274?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+2200",
+              "athlete": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/5041939?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+3000",
+              "athlete": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/3032977?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+3500",
+              "athlete": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4065648?lang=en&region=us"
+              }
+            },
+            {
+              "value": "+10000",
+              "athlete": {
+                "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/athletes/4278073?lang=en&region=us"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

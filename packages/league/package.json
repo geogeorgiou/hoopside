@@ -1,0 +1,21 @@
+{
+  "name": "@hoopside/league",
+  "private": true,
+  "description": "The league at one moment: teams, games, players and the MVP race, as validated data, plus a saved copy.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test:unit": "vp test run"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

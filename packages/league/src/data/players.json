@@ -1,0 +1,301 @@
+[
+  {
+    "name": "Luka Dončić",
+    "teamId": "LAL",
+    "games": 26,
+    "averages": {
+      "points": 36.2,
+      "rebounds": 6.3,
+      "assists": 7.9,
+      "fieldGoals": 45.9,
+      "threes": 4.8,
+      "blocks": 0.5
+    }
+  },
+  {
+    "name": "Victor Wembanyama",
+    "teamId": "SAS",
+    "games": 31,
+    "averages": {
+      "points": 31.7,
+      "rebounds": 12.5,
+      "assists": 2.9,
+      "fieldGoals": 52.2,
+      "threes": 2.1,
+      "blocks": 3.7
+    }
+  },
+  {
+    "name": "Shai Gilgeous-Alexander",
+    "teamId": "OKC",
+    "games": 31,
+    "averages": {
+      "points": 31,
+      "rebounds": 4.1,
+      "assists": 5.3,
+      "fieldGoals": 47.2,
+      "threes": 2.2,
+      "blocks": 1
+    }
+  },
+  {
+    "name": "Stephen Curry",
+    "teamId": "GSW",
+    "games": 19,
+    "averages": {
+      "points": 28.4,
+      "rebounds": 4.1,
+      "assists": 3.9,
+      "fieldGoals": 49.5,
+      "threes": 4.8,
+      "blocks": 0.4
+    }
+  },
+  {
+    "name": "Scottie Barnes",
+    "teamId": "TOR",
+    "games": 20,
+    "averages": {
+      "points": 28.1,
+      "rebounds": 6.8,
+      "assists": 5.6,
+      "fieldGoals": 50.7,
+      "threes": 0.9,
+      "blocks": 1.2
+    }
+  },
+  {
+    "name": "Cooper Flagg",
+    "teamId": "DAL",
+    "games": 30,
+    "averages": {
+      "points": 28,
+      "rebounds": 7,
+      "assists": 8.2,
+      "fieldGoals": 49,
+      "threes": 1.6,
+      "blocks": 1.1
+    }
+  },
+  {
+    "name": "Jayson Tatum",
+    "teamId": "BOS",
+    "games": 29,
+    "averages": {
+      "points": 27.6,
+      "rebounds": 6.9,
+      "assists": 6.9,
+      "fieldGoals": 43.1,
+      "threes": 3.1,
+      "blocks": 0.7
+    }
+  },
+  {
+    "name": "Devin Booker",
+    "teamId": "PHX",
+    "games": 32,
+    "averages": {
+      "points": 26.8,
+      "rebounds": 3,
+      "assists": 4.9,
+      "fieldGoals": 45.9,
+      "threes": 2.3,
+      "blocks": 0.2
+    }
+  },
+  {
+    "name": "Giannis Antetokounmpo",
+    "teamId": "MIA",
+    "games": 31,
+    "averages": {
+      "points": 26.7,
+      "rebounds": 12.2,
+      "assists": 5.1,
+      "fieldGoals": 58.8,
+      "threes": 0.7,
+      "blocks": 1.3
+    }
+  },
+  {
+    "name": "Jamal Murray",
+    "teamId": "DEN",
+    "games": 30,
+    "averages": {
+      "points": 26.3,
+      "rebounds": 4.4,
+      "assists": 5.6,
+      "fieldGoals": 49.6,
+      "threes": 3.2,
+      "blocks": 1
+    }
+  },
+  {
+    "name": "Jalen Brunson",
+    "teamId": "NYK",
+    "games": 31,
+    "averages": {
+      "points": 25.7,
+      "rebounds": 3,
+      "assists": 6.1,
+      "fieldGoals": 42.9,
+      "threes": 2.3,
+      "blocks": 0.3
+    }
+  },
+  {
+    "name": "Austin Reaves",
+    "teamId": "LAL",
+    "games": 27,
+    "averages": {
+      "points": 25.4,
+      "rebounds": 4,
+      "assists": 5.4,
+      "fieldGoals": 47.8,
+      "threes": 2.4,
+      "blocks": 0.2
+    }
+  },
+  {
+    "name": "Donovan Mitchell",
+    "teamId": "CLE",
+    "games": 32,
+    "averages": {
+      "points": 25.2,
+      "rebounds": 4.2,
+      "assists": 5.2,
+      "fieldGoals": 48.7,
+      "threes": 2.7,
+      "blocks": 0.3
+    }
+  },
+  {
+    "name": "Franz Wagner",
+    "teamId": "ORL",
+    "games": 23,
+    "averages": {
+      "points": 24.7,
+      "rebounds": 6.8,
+      "assists": 7.7,
+      "fieldGoals": 47.6,
+      "threes": 1.1,
+      "blocks": 0.4
+    }
+  },
+  {
+    "name": "Darius Acuff Jr.",
+    "teamId": "SAC",
+    "games": 31,
+    "averages": {
+      "points": 24.6,
+      "rebounds": 3.5,
+      "assists": 7.1,
+      "fieldGoals": 40.3,
+      "threes": 2.9,
+      "blocks": 0.3
+    }
+  },
+  {
+    "name": "Tyrese Maxey",
+    "teamId": "PHI",
+    "games": 32,
+    "averages": {
+      "points": 24.5,
+      "rebounds": 3.3,
+      "assists": 5.3,
+      "fieldGoals": 46.7,
+      "threes": 2.2,
+      "blocks": 0.6
+    }
+  },
+  {
+    "name": "Anthony Davis",
+    "teamId": "WAS",
+    "games": 27,
+    "averages": {
+      "points": 24.2,
+      "rebounds": 11.3,
+      "assists": 2.4,
+      "fieldGoals": 52.7,
+      "threes": 0.7,
+      "blocks": 1.6
+    }
+  },
+  {
+    "name": "Cade Cunningham",
+    "teamId": "DET",
+    "games": 15,
+    "averages": {
+      "points": 24.2,
+      "rebounds": 5.1,
+      "assists": 8.3,
+      "fieldGoals": 46.7,
+      "threes": 1.9,
+      "blocks": 0.9
+    }
+  },
+  {
+    "name": "Nikola Jokić",
+    "teamId": "DEN",
+    "games": 31,
+    "averages": {
+      "points": 23.5,
+      "rebounds": 9.9,
+      "assists": 8.9,
+      "fieldGoals": 52.7,
+      "threes": 1.4,
+      "blocks": 0.7
+    }
+  },
+  {
+    "name": "Alperen Sengun",
+    "teamId": "HOU",
+    "games": 29,
+    "averages": {
+      "points": 23.2,
+      "rebounds": 9.2,
+      "assists": 7.2,
+      "fieldGoals": 56,
+      "threes": 0.9,
+      "blocks": 0.8
+    }
+  },
+  {
+    "name": "Deni Avdija",
+    "teamId": "POR",
+    "games": 31,
+    "averages": {
+      "points": 22.9,
+      "rebounds": 7.6,
+      "assists": 6.3,
+      "fieldGoals": 47,
+      "threes": 1.9,
+      "blocks": 0.5
+    }
+  },
+  {
+    "name": "Julius Randle",
+    "teamId": "BKN",
+    "games": 33,
+    "averages": {
+      "points": 22.6,
+      "rebounds": 6.7,
+      "assists": 4.2,
+      "fieldGoals": 48.1,
+      "threes": 1.8,
+      "blocks": 0.1
+    }
+  },
+  {
+    "name": "Zion Williamson",
+    "teamId": "NOP",
+    "games": 30,
+    "averages": {
+      "points": 22.3,
+      "rebounds": 5.4,
+      "assists": 3,
+      "fieldGoals": 57.4,
+      "threes": 0.5,
+      "blocks": 0.9
+    }
+  }
+]

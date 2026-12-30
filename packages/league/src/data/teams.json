@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ATL",
+    "name": "Hawks",
+    "color": "#C8102E",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 4,
+    "wins": 19,
+    "losses": 13,
+    "gamesBehind": 5,
+    "averages": {
+      "points": 113.4,
+      "rebounds": 45.3,
+      "assists": 28.7,
+      "fieldGoals": 44.6,
+      "blocks": 3.8
+    }
+  },
+  {
+    "id": "BOS",
+    "name": "Celtics",
+    "color": "#007A33",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 1,
+    "wins": 24,
+    "losses": 8,
+    "gamesBehind": 0,
+    "averages": {
+      "points": 114.8,
+      "rebounds": 45.3,
+      "assists": 27.4,
+      "fieldGoals": 45.7,
+      "blocks": 4.5
+    }
+  },
+  {
+    "id": "BKN",
+    "name": "Nets",
+    "color": "#E9E9E7",
+    "ink": "#111111",
+    "conference": "East",
+    "seed": 13,
+    "wins": 12,
+    "losses": 21,
+    "gamesBehind": 12.5,
+    "averages": {
+      "points": 110.1,
+      "rebounds": 41.9,
+      "assists": 24.9,
+      "fieldGoals": 44.5,
+      "blocks": 4.3
+    }
+  },
+  {
+    "id": "CHA",
+    "name": "Hornets",
+    "color": "#00788C",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 10,
+    "wins": 14,
+    "losses": 18,
+    "gamesBehind": 10,
+    "averages": {
+      "points": 105.7,
+      "rebounds": 45.2,
+      "assists": 23.1,
+      "fieldGoals": 43.3,
+      "blocks": 4.6
+    }
+  },
+  {
+    "id": "CHI",
+    "name": "Bulls",
+    "color": "#CE1141",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 12,
+    "wins": 13,
+    "losses": 19,
+    "gamesBehind": 11,
+    "averages": {
+      "points": 115.4,
+      "rebounds": 43.0,
+      "assists": 28.5,
+      "fieldGoals": 46.4,
+      "blocks": 5.3
+    }
+  },
+  {
+    "id": "CLE",
+    "name": "Cavaliers",
+    "color": "#860038",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 8,
+    "wins": 15,
+    "losses": 18,
+    "gamesBehind": 9.5,
+    "averages": {
+      "points": 115.7,
+      "rebounds": 43.2,
+      "assists": 26.4,
+      "fieldGoals": 47.1,
+      "blocks": 4.8
+    }
+  },
+  {
+    "id": "DAL",
+    "name": "Mavericks",
+    "color": "#0053BC",
+    "ink": "#FFFFFF",
+    "conference": "West",
+    "seed": 5,
+    "wins": 20,
+    "losses": 11,
+    "gamesBehind": 7,
+    "averages": {
+      "points": 114.5,
+      "rebounds": 43.3,
+      "assists": 26.9,
+      "fieldGoals": 47.7,
+      "blocks": 5.7
+    }
+  },
+  {
+    "id": "DEN",
+    "name": "Nuggets",
+    "color": "#FEC524",
+    "ink": "#0E2240",
+    "conference": "West",
+    "seed": 7,
+    "wins": 18,
+    "losses": 13,
+    "gamesBehind": 9,
+    "averages": {
+      "points": 115.9,
+      "rebounds": 41.6,
+      "assists": 28.1,
+      "fieldGoals": 48.2,
+      "blocks": 4.5
+    }
+  },
+  {
+    "id": "DET",
+    "name": "Pistons",
+    "color": "#1D42BA",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 5,
+    "wins": 19,
+    "losses": 13,
+    "gamesBehind": 5,
+    "averages": {
+      "points": 111.2,
+      "rebounds": 40.5,
+      "assists": 28.0,
+      "fieldGoals": 46.3,
+      "blocks": 5.4
+    }
+  },
+  {
+    "id": "GSW",
+    "name": "Warriors",
+    "color": "#FFC72C",
+    "ink": "#1D428A",
+    "conference": "West",
+    "seed": 11,
+    "wins": 16,
+    "losses": 17,
+    "gamesBehind": 12,
+    "averages": {
+      "points": 112.6,
+      "rebounds": 43.8,
+      "assists": 28.4,
+      "fieldGoals": 45.2,
+      "blocks": 5.1
+    }
+  },
+  {
+    "id": "HOU",
+    "name": "Rockets",
+    "color": "#CE1141",
+    "ink": "#FFFFFF",
+    "conference": "West",
+    "seed": 3,
+    "wins": 22,
+    "losses": 10,
+    "gamesBehind": 5.5,
+    "averages": {
+      "points": 117.6,
+      "rebounds": 44.8,
+      "assists": 28.3,
+      "fieldGoals": 49.0,
+      "blocks": 5.3
+    }
+  },
+  {
+    "id": "IND",
+    "name": "Pacers",
+    "color": "#FDBB30",
+    "ink": "#002D62",
+    "conference": "East",
+    "seed": 9,
+    "wins": 15,
+    "losses": 18,
+    "gamesBehind": 9.5,
+    "averages": {
+      "points": 113.7,
+      "rebounds": 42.6,
+      "assists": 28.1,
+      "fieldGoals": 47.7,
+      "blocks": 4.3
+    }
+  },
+  {
+    "id": "LAC",
+    "name": "Clippers",
+    "color": "#1D428A",
+    "ink": "#FFFFFF",
+    "conference": "West",
+    "seed": 14,
+    "wins": 6,
+    "losses": 26,
+    "gamesBehind": 21.5,
+    "averages": {
+      "points": 108.7,
+      "rebounds": 41.2,
+      "assists": 25.5,
+      "fieldGoals": 44.8,
+      "blocks": 4.5
+    }
+  },
+  {
+    "id": "LAL",
+    "name": "Lakers",
+    "color": "#FDB927",
+    "ink": "#552583",
+    "conference": "West",
+    "seed": 2,
+    "wins": 25,
+    "losses": 8,
+    "gamesBehind": 3,
+    "averages": {
+      "points": 116.9,
+      "rebounds": 41.8,
+      "assists": 24.7,
+      "fieldGoals": 47.9,
+      "blocks": 5.8
+    }
+  },
+  {
+    "id": "MEM",
+    "name": "Grizzlies",
+    "color": "#5D76A9",
+    "ink": "#0B1026",
+    "conference": "West",
+    "seed": 6,
+    "wins": 22,
+    "losses": 13,
+    "gamesBehind": 7,
+    "averages": {
+      "points": 114.9,
+      "rebounds": 45.1,
+      "assists": 26.3,
+      "fieldGoals": 46.6,
+      "blocks": 5.0
+    }
+  },
+  {
+    "id": "MIA",
+    "name": "Heat",
+    "color": "#98002E",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 3,
+    "wins": 20,
+    "losses": 13,
+    "gamesBehind": 4.5,
+    "averages": {
+      "points": 117.0,
+      "rebounds": 42.4,
+      "assists": 28.8,
+      "fieldGoals": 46.9,
+      "blocks": 5.1
+    }
+  },
+  {
+    "id": "MIL",
+    "name": "Bucks",
+    "color": "#00552A",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 15,
+    "wins": 5,
+    "losses": 29,
+    "gamesBehind": 20,
+    "averages": {
+      "points": 108.5,
+      "rebounds": 43.6,
+      "assists": 25.4,
+      "fieldGoals": 44.0,
+      "blocks": 4.2
+    }
+  },
+  {
+    "id": "MIN",
+    "name": "Timberwolves",
+    "color": "#236192",
+    "ink": "#FFFFFF",
+    "conference": "West",
+    "seed": 4,
+    "wins": 22,
+    "losses": 12,
+    "gamesBehind": 6.5,
+    "averages": {
+      "points": 114.9,
+      "rebounds": 46.6,
+      "assists": 26.1,
+      "fieldGoals": 47.9,
+      "blocks": 5.1
+    }
+  },
+  {
+    "id": "NOP",
+    "name": "Pelicans",
+    "color": "#B4975A",
+    "ink": "#0C2340",
+    "conference": "West",
+    "seed": 13,
+    "wins": 8,
+    "losses": 26,
+    "gamesBehind": 20.5,
+    "averages": {
+      "points": 111.8,
+      "rebounds": 42.9,
+      "assists": 22.6,
+      "fieldGoals": 44.6,
+      "blocks": 5.2
+    }
+  },
+  {
+    "id": "NYK",
+    "name": "Knicks",
+    "color": "#F58426",
+    "ink": "#0B2A66",
+    "conference": "East",
+    "seed": 7,
+    "wins": 16,
+    "losses": 16,
+    "gamesBehind": 8,
+    "averages": {
+      "points": 108.8,
+      "rebounds": 44.3,
+      "assists": 26.8,
+      "fieldGoals": 44.9,
+      "blocks": 4.3
+    }
+  },
+  {
+    "id": "OKC",
+    "name": "Thunder",
+    "color": "#0072B5",
+    "ink": "#FFFFFF",
+    "conference": "West",
+    "seed": 8,
+    "wins": 19,
+    "losses": 14,
+    "gamesBehind": 9,
+    "averages": {
+      "points": 113.5,
+      "rebounds": 44.1,
+      "assists": 23.7,
+      "fieldGoals": 47.2,
+      "blocks": 4.9
+    }
+  },
+  {
+    "id": "ORL",
+    "name": "Magic",
+    "color": "#0B6FB5",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 6,
+    "wins": 17,
+    "losses": 15,
+    "gamesBehind": 7,
+    "averages": {
+      "points": 108.3,
+      "rebounds": 44.3,
+      "assists": 26.3,
+      "fieldGoals": 45.3,
+      "blocks": 4.4
+    }
+  },
+  {
+    "id": "PHI",
+    "name": "76ers",
+    "color": "#0A63B0",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 2,
+    "wins": 22,
+    "losses": 11,
+    "gamesBehind": 2.5,
+    "averages": {
+      "points": 111.5,
+      "rebounds": 41.0,
+      "assists": 25.5,
+      "fieldGoals": 46.1,
+      "blocks": 4.8
+    }
+  },
+  {
+    "id": "PHX",
+    "name": "Suns",
+    "color": "#E56020",
+    "ink": "#1D1160",
+    "conference": "West",
+    "seed": 10,
+    "wins": 16,
+    "losses": 16,
+    "gamesBehind": 11.5,
+    "averages": {
+      "points": 111.9,
+      "rebounds": 40.7,
+      "assists": 25.0,
+      "fieldGoals": 47.0,
+      "blocks": 3.7
+    }
+  },
+  {
+    "id": "POR",
+    "name": "Trail Blazers",
+    "color": "#E03A3E",
+    "ink": "#000000",
+    "conference": "West",
+    "seed": 9,
+    "wins": 18,
+    "losses": 15,
+    "gamesBehind": 10,
+    "averages": {
+      "points": 113.0,
+      "rebounds": 46.7,
+      "assists": 25.0,
+      "fieldGoals": 44.3,
+      "blocks": 5.5
+    }
+  },
+  {
+    "id": "SAC",
+    "name": "Kings",
+    "color": "#5A2D81",
+    "ink": "#FFFFFF",
+    "conference": "West",
+    "seed": 15,
+    "wins": 4,
+    "losses": 27,
+    "gamesBehind": 23,
+    "averages": {
+      "points": 106.4,
+      "rebounds": 42.2,
+      "assists": 24.5,
+      "fieldGoals": 44.5,
+      "blocks": 3.6
+    }
+  },
+  {
+    "id": "SAS",
+    "name": "Spurs",
+    "color": "#C4CED4",
+    "ink": "#14181B",
+    "conference": "West",
+    "seed": 1,
+    "wins": 29,
+    "losses": 6,
+    "gamesBehind": 0,
+    "averages": {
+      "points": 115.6,
+      "rebounds": 47.3,
+      "assists": 27.7,
+      "fieldGoals": 46.1,
+      "blocks": 6.4
+    }
+  },
+  {
+    "id": "TOR",
+    "name": "Raptors",
+    "color": "#CE1141",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 11,
+    "wins": 13,
+    "losses": 19,
+    "gamesBehind": 11,
+    "averages": {
+      "points": 110.3,
+      "rebounds": 41.1,
+      "assists": 27.4,
+      "fieldGoals": 45.3,
+      "blocks": 4.3
+    }
+  },
+  {
+    "id": "UTA",
+    "name": "Jazz",
+    "color": "#F9EE6A",
+    "ink": "#14181B",
+    "conference": "West",
+    "seed": 12,
+    "wins": 9,
+    "losses": 24,
+    "gamesBehind": 19,
+    "averages": {
+      "points": 111.8,
+      "rebounds": 43.1,
+      "assists": 26.9,
+      "fieldGoals": 46.4,
+      "blocks": 5.0
+    }
+  },
+  {
+    "id": "WAS",
+    "name": "Wizards",
+    "color": "#E31837",
+    "ink": "#FFFFFF",
+    "conference": "East",
+    "seed": 14,
+    "wins": 12,
+    "losses": 21,
+    "gamesBehind": 12.5,
+    "averages": {
+      "points": 109.2,
+      "rebounds": 42.4,
+      "assists": 24.8,
+      "fieldGoals": 45.7,
+      "blocks": 6.1
+    }
+  }
+]

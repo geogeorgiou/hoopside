@@ -1,0 +1,29 @@
+node_modules/
+*.tsbuildinfo
+
+# production
+dist/
+.output/
+.nitro/
+.tanstack/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+pnpm-debug.log*
+
+# testing
+**/coverage
+**/test-results
+**/playwright-report
+
+# local env files (the Gemini key lives here)
+.env
+.env.*
+!.env.example
+
+# AI artifacts
+.claude/settings.local.json

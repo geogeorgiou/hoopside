@@ -1,0 +1,23 @@
+{
+  "name": "@hoopside/surfaces",
+  "private": true,
+  "description": "The A2UI catalog HoopSide draws with: component schemas, actions and a typed builder, free of React.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test:unit": "vp test run"
+  },
+  "dependencies": {
+    "@a2ui/web_core": "0.15.0",
+    "@ag-ui/a2ui-toolkit": "0.0.5",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

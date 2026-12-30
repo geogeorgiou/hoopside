@@ -1,0 +1,159 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "year": 2027
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401909456",
+      "date": "2026-12-12T01:00Z",
+      "name": "San Antonio Spurs at Boston Celtics",
+      "season": {
+        "year": 2027,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "94",
+              "team": {
+                "id": "2",
+                "abbreviation": "BOS",
+                "displayName": "Boston Celtics"
+              },
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "22",
+                      "athlete": {
+                        "id": "4251",
+                        "displayName": "Paul George",
+                        "jersey": "13"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "18",
+                      "athlete": {
+                        "id": "4065648",
+                        "displayName": "Jayson Tatum",
+                        "jersey": "0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "4065648",
+                        "displayName": "Jayson Tatum",
+                        "jersey": "0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "22 PTS, 6 REB",
+                      "athlete": {
+                        "id": "4251",
+                        "displayName": "Paul George",
+                        "jersey": "13"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "84",
+              "team": {
+                "id": "24",
+                "abbreviation": "SA",
+                "displayName": "San Antonio Spurs"
+              },
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "30",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "14",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "5037871",
+                        "displayName": "Dylan Harper",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "30 PTS, 14 REB",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

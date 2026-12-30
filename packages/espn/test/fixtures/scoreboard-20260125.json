@@ -1,0 +1,1207 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "year": 2026
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401810505",
+      "date": "2026-01-25T20:00Z",
+      "name": "Sacramento Kings at Detroit Pistons",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "139",
+              "team": {
+                "id": "8",
+                "abbreviation": "DET",
+                "displayName": "Detroit Pistons"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "33-11"
+                },
+                {
+                  "type": "home",
+                  "summary": "19-5"
+                },
+                {
+                  "type": "road",
+                  "summary": "14-6"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "29",
+                      "athlete": {
+                        "id": "4432166",
+                        "displayName": "Cade Cunningham",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "4432810",
+                        "displayName": "Isaiah Stewart",
+                        "jersey": "28"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "4432166",
+                        "displayName": "Cade Cunningham",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "29 PTS, 11 AST, 3 STL",
+                      "athlete": {
+                        "id": "4432166",
+                        "displayName": "Cade Cunningham",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "116",
+              "team": {
+                "id": "23",
+                "abbreviation": "SAC",
+                "displayName": "Sacramento Kings"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "12-35"
+                },
+                {
+                  "type": "home",
+                  "summary": "9-16"
+                },
+                {
+                  "type": "road",
+                  "summary": "3-19"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "19",
+                      "athlete": {
+                        "id": "4066262",
+                        "displayName": "Malik Monk",
+                        "jersey": "0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "9",
+                      "athlete": {
+                        "id": "4433174",
+                        "displayName": "Dylan Cardwell",
+                        "jersey": "32"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "3155942",
+                        "displayName": "Domantas Sabonis",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "12 PTS, 7 REB, 8 AST",
+                      "athlete": {
+                        "id": "3155942",
+                        "displayName": "Domantas Sabonis",
+                        "jersey": "11"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401810506",
+      "date": "2026-01-25T20:30Z",
+      "name": "Denver Nuggets at Memphis Grizzlies",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_POSTPONED",
+          "completed": false
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "team": {
+                "id": "29",
+                "abbreviation": "MEM",
+                "displayName": "Memphis Grizzlies"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "25-57"
+                },
+                {
+                  "type": "home",
+                  "summary": "13-27"
+                },
+                {
+                  "type": "road",
+                  "summary": "11-29"
+                }
+              ],
+              "leaders": []
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "team": {
+                "id": "7",
+                "abbreviation": "DEN",
+                "displayName": "Denver Nuggets"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "54-28"
+                },
+                {
+                  "type": "home",
+                  "summary": "28-13"
+                },
+                {
+                  "type": "road",
+                  "summary": "26-15"
+                }
+              ],
+              "leaders": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401857824",
+      "date": "2026-01-25T22:30Z",
+      "name": "Golden State Warriors at Minnesota Timberwolves",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "85",
+              "team": {
+                "id": "16",
+                "abbreviation": "MIN",
+                "displayName": "Minnesota Timberwolves"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "27-19"
+                },
+                {
+                  "type": "home",
+                  "summary": "15-8"
+                },
+                {
+                  "type": "road",
+                  "summary": "12-11"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "32",
+                      "athlete": {
+                        "id": "4594268",
+                        "displayName": "Anthony Edwards",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "4594268",
+                        "displayName": "Anthony Edwards",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "3064514",
+                        "displayName": "Julius Randle",
+                        "jersey": "30"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "32 PTS, 11 REB",
+                      "athlete": {
+                        "id": "4594268",
+                        "displayName": "Anthony Edwards",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "111",
+              "team": {
+                "id": "9",
+                "abbreviation": "GS",
+                "displayName": "Golden State Warriors"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "26-21"
+                },
+                {
+                  "type": "home",
+                  "summary": "17-7"
+                },
+                {
+                  "type": "road",
+                  "summary": "9-14"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "26",
+                      "athlete": {
+                        "id": "3975",
+                        "displayName": "Stephen Curry",
+                        "jersey": "30"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "4432171",
+                        "displayName": "Moses Moody",
+                        "jersey": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "3975",
+                        "displayName": "Stephen Curry",
+                        "jersey": "30"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "26 PTS, 7 AST, 4 STL",
+                      "athlete": {
+                        "id": "3975",
+                        "displayName": "Stephen Curry",
+                        "jersey": "30"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401810507",
+      "date": "2026-01-26T00:00Z",
+      "name": "Dallas Mavericks at Milwaukee Bucks",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_POSTPONED",
+          "completed": false
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "team": {
+                "id": "15",
+                "abbreviation": "MIL",
+                "displayName": "Milwaukee Bucks"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "32-50"
+                },
+                {
+                  "type": "home",
+                  "summary": "19-22"
+                },
+                {
+                  "type": "road",
+                  "summary": "13-28"
+                }
+              ],
+              "leaders": []
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "team": {
+                "id": "6",
+                "abbreviation": "DAL",
+                "displayName": "Dallas Mavericks"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "26-56"
+                },
+                {
+                  "type": "home",
+                  "summary": "16-25"
+                },
+                {
+                  "type": "road",
+                  "summary": "10-30"
+                }
+              ],
+              "leaders": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401810508",
+      "date": "2026-01-26T00:00Z",
+      "name": "Toronto Raptors at Oklahoma City Thunder",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "101",
+              "team": {
+                "id": "25",
+                "abbreviation": "OKC",
+                "displayName": "Oklahoma City Thunder"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "37-10"
+                },
+                {
+                  "type": "home",
+                  "summary": "20-5"
+                },
+                {
+                  "type": "road",
+                  "summary": "17-5"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "24",
+                      "athlete": {
+                        "id": "4278073",
+                        "displayName": "Shai Gilgeous-Alexander",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "athlete": {
+                        "id": "4433255",
+                        "displayName": "Chet Holmgren",
+                        "jersey": "7"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "4278073",
+                        "displayName": "Shai Gilgeous-Alexander",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "24 PTS, 6 AST",
+                      "athlete": {
+                        "id": "4278073",
+                        "displayName": "Shai Gilgeous-Alexander",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "103",
+              "team": {
+                "id": "28",
+                "abbreviation": "TOR",
+                "displayName": "Toronto Raptors"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "29-19"
+                },
+                {
+                  "type": "home",
+                  "summary": "13-10"
+                },
+                {
+                  "type": "road",
+                  "summary": "16-9"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "23",
+                      "athlete": {
+                        "id": "4395724",
+                        "displayName": "Immanuel Quickley",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "4395724",
+                        "displayName": "Immanuel Quickley",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "4433134",
+                        "displayName": "Scottie Barnes",
+                        "jersey": "4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "23 PTS, 11 REB",
+                      "athlete": {
+                        "id": "4395724",
+                        "displayName": "Immanuel Quickley",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401810509",
+      "date": "2026-01-26T00:00Z",
+      "name": "New Orleans Pelicans at San Antonio Spurs",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "95",
+              "team": {
+                "id": "24",
+                "abbreviation": "SA",
+                "displayName": "San Antonio Spurs"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "31-15"
+                },
+                {
+                  "type": "home",
+                  "summary": "16-6"
+                },
+                {
+                  "type": "road",
+                  "summary": "15-9"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "16",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "16",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "4066259",
+                        "displayName": "De'Aaron Fox",
+                        "jersey": "4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "16 PTS, 16 REB, 4 BLK",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "104",
+              "team": {
+                "id": "3",
+                "abbreviation": "NO",
+                "displayName": "New Orleans Pelicans"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "12-36"
+                },
+                {
+                  "type": "home",
+                  "summary": "7-19"
+                },
+                {
+                  "type": "road",
+                  "summary": "5-17"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "24",
+                      "athlete": {
+                        "id": "4397136",
+                        "displayName": "Saddiq Bey",
+                        "jersey": "41"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "14",
+                      "athlete": {
+                        "id": "5061589",
+                        "displayName": "Yves Missi",
+                        "jersey": "21"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "9",
+                      "athlete": {
+                        "id": "4397688",
+                        "displayName": "Trey Murphy III",
+                        "jersey": "7"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "24 PTS, 10 REB",
+                      "athlete": {
+                        "id": "4395628",
+                        "displayName": "Zion Williamson",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401810510",
+      "date": "2026-01-26T01:00Z",
+      "name": "Miami Heat at Phoenix Suns",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "102",
+              "team": {
+                "id": "21",
+                "abbreviation": "PHX",
+                "displayName": "Phoenix Suns"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "27-19"
+                },
+                {
+                  "type": "home",
+                  "summary": "14-6"
+                },
+                {
+                  "type": "road",
+                  "summary": "13-13"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "26",
+                      "athlete": {
+                        "id": "3155526",
+                        "displayName": "Dillon Brooks",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "4701232",
+                        "displayName": "Mark Williams",
+                        "jersey": "25"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "athlete": {
+                        "id": "2583632",
+                        "displayName": "Royce O'Neale",
+                        "jersey": "00"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "26 PTS",
+                      "athlete": {
+                        "id": "3155526",
+                        "displayName": "Dillon Brooks",
+                        "jersey": "3"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "111",
+              "team": {
+                "id": "14",
+                "abbreviation": "MIA",
+                "displayName": "Miami Heat"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "25-22"
+                },
+                {
+                  "type": "home",
+                  "summary": "15-7"
+                },
+                {
+                  "type": "road",
+                  "summary": "10-15"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "22",
+                      "athlete": {
+                        "id": "4066261",
+                        "displayName": "Bam Adebayo",
+                        "jersey": "13"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "athlete": {
+                        "id": "2595516",
+                        "displayName": "Norman Powell",
+                        "jersey": "24"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "4432848",
+                        "displayName": "Jaime Jaquez Jr.",
+                        "jersey": "24"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "20 PTS, 6 AST",
+                      "athlete": {
+                        "id": "4432848",
+                        "displayName": "Jaime Jaquez Jr.",
+                        "jersey": "24"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401810511",
+      "date": "2026-01-26T02:00Z",
+      "name": "Brooklyn Nets at LA Clippers",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "126",
+              "team": {
+                "id": "12",
+                "abbreviation": "LAC",
+                "displayName": "LA Clippers"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "21-24"
+                },
+                {
+                  "type": "home",
+                  "summary": "13-9"
+                },
+                {
+                  "type": "road",
+                  "summary": "8-15"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "28",
+                      "athlete": {
+                        "id": "6450",
+                        "displayName": "Kawhi Leonard",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "10",
+                      "athlete": {
+                        "id": "4017837",
+                        "displayName": "Ivica Zubac",
+                        "jersey": "40"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "8",
+                      "athlete": {
+                        "id": "3992",
+                        "displayName": "James Harden",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "28 PTS",
+                      "athlete": {
+                        "id": "6450",
+                        "displayName": "Kawhi Leonard",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "89",
+              "team": {
+                "id": "17",
+                "abbreviation": "BKN",
+                "displayName": "Brooklyn Nets"
+              },
+              "records": [
+                {
+                  "type": "total",
+                  "summary": "12-32"
+                },
+                {
+                  "type": "home",
+                  "summary": "6-17"
+                },
+                {
+                  "type": "road",
+                  "summary": "6-15"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "14",
+                      "athlete": {
+                        "id": "5107173",
+                        "displayName": "Danny Wolf",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "7",
+                      "athlete": {
+                        "id": "5107173",
+                        "displayName": "Danny Wolf",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "athlete": {
+                        "id": "5175643",
+                        "displayName": "Egor Demin",
+                        "jersey": "8"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "14 PTS, 7 REB",
+                      "athlete": {
+                        "id": "5107173",
+                        "displayName": "Danny Wolf",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

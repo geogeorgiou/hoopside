@@ -1,0 +1,23 @@
+{
+  "name": "@hoopside/espn",
+  "private": true,
+  "description": "The live league: read from ESPN, checked, and kept in memory for a day. Server only.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test:unit": "vp test run",
+    "test:live": "vp test run --config live.config.ts"
+  },
+  "dependencies": {
+    "@hoopside/league": "workspace:*",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

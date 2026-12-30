@@ -1,0 +1,611 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "year": 2026
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401838140",
+      "date": "2026-02-15T22:00Z",
+      "name": "World World at Team Stars Team Stars",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "37",
+              "team": {
+                "id": "132374",
+                "abbreviation": "STARS",
+                "displayName": "Team Stars"
+              },
+              "records": [],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "13",
+                      "athlete": {
+                        "id": "4594268",
+                        "displayName": "Anthony Edwards",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "athlete": {
+                        "id": "4433134",
+                        "displayName": "Scottie Barnes",
+                        "jersey": "4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "athlete": {
+                        "id": "3136193",
+                        "displayName": "Devin Booker",
+                        "jersey": "15"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "13 PTS",
+                      "athlete": {
+                        "id": "4594268",
+                        "displayName": "Anthony Edwards",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "35",
+              "team": {
+                "id": "111386",
+                "abbreviation": "WORLD",
+                "displayName": "World"
+              },
+              "records": [],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "14",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "athlete": {
+                        "id": "3936299",
+                        "displayName": "Jamal Murray",
+                        "jersey": "27"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "14 PTS, 6 REB, 3 BLK",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401838141",
+      "date": "2026-02-15T22:55Z",
+      "name": "Team Stars Team Stars at Team Stripes Team Stripes",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "42",
+              "team": {
+                "id": "132375",
+                "abbreviation": "STRIPES",
+                "displayName": "Team Stripes"
+              },
+              "records": [],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "3917376",
+                        "displayName": "Jaylen Brown",
+                        "jersey": "7"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "athlete": {
+                        "id": "6450",
+                        "displayName": "Kawhi Leonard",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "athlete": {
+                        "id": "3908809",
+                        "displayName": "Donovan Mitchell",
+                        "jersey": "45"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "11 PTS",
+                      "athlete": {
+                        "id": "3917376",
+                        "displayName": "Jaylen Brown",
+                        "jersey": "7"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "40",
+              "team": {
+                "id": "132374",
+                "abbreviation": "STARS",
+                "displayName": "Team Stars"
+              },
+              "records": [],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "athlete": {
+                        "id": "4432166",
+                        "displayName": "Cade Cunningham",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "5",
+                      "athlete": {
+                        "id": "3136193",
+                        "displayName": "Devin Booker",
+                        "jersey": "15"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "athlete": {
+                        "id": "4432166",
+                        "displayName": "Cade Cunningham",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "11 PTS",
+                      "athlete": {
+                        "id": "4432166",
+                        "displayName": "Cade Cunningham",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401838142",
+      "date": "2026-02-15T23:25Z",
+      "name": "World World at Team Stripes Team Stripes",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "48",
+              "team": {
+                "id": "132375",
+                "abbreviation": "STRIPES",
+                "displayName": "Team Stripes"
+              },
+              "records": [],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "31",
+                      "athlete": {
+                        "id": "6450",
+                        "displayName": "Kawhi Leonard",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "athlete": {
+                        "id": "6450",
+                        "displayName": "Kawhi Leonard",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "athlete": {
+                        "id": "1966",
+                        "displayName": "LeBron James",
+                        "jersey": "23"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "31 PTS",
+                      "athlete": {
+                        "id": "6450",
+                        "displayName": "Kawhi Leonard",
+                        "jersey": "2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "45",
+              "team": {
+                "id": "111386",
+                "abbreviation": "WORLD",
+                "displayName": "World"
+              },
+              "records": [],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "19",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "athlete": {
+                        "id": "3149673",
+                        "displayName": "Pascal Siakam",
+                        "jersey": "43"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "athlete": {
+                        "id": "3936299",
+                        "displayName": "Jamal Murray",
+                        "jersey": "27"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "19 PTS",
+                      "athlete": {
+                        "id": "5104157",
+                        "displayName": "Victor Wembanyama",
+                        "jersey": "1"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401838143",
+      "date": "2026-02-16T00:10Z",
+      "name": "Team Stars Team Stars at Team Stripes Team Stripes",
+      "season": {
+        "year": 2026,
+        "type": 2,
+        "slug": "regular-season"
+      },
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "21",
+              "team": {
+                "id": "132375",
+                "abbreviation": "STRIPES",
+                "displayName": "Team Stripes"
+              },
+              "records": [],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "6",
+                      "athlete": {
+                        "id": "3908809",
+                        "displayName": "Donovan Mitchell",
+                        "jersey": "45"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "athlete": {
+                        "id": "1966",
+                        "displayName": "LeBron James",
+                        "jersey": "23"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "2",
+                      "athlete": {
+                        "id": "4066259",
+                        "displayName": "De'Aaron Fox",
+                        "jersey": "4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "5 PTS",
+                      "athlete": {
+                        "id": "1966",
+                        "displayName": "LeBron James",
+                        "jersey": "23"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "homeAway": "away",
+              "score": "47",
+              "team": {
+                "id": "132374",
+                "abbreviation": "STARS",
+                "displayName": "Team Stars"
+              },
+              "records": [],
+              "leaders": [
+                {
+                  "name": "points",
+                  "leaders": [
+                    {
+                      "displayValue": "9",
+                      "athlete": {
+                        "id": "4431678",
+                        "displayName": "Tyrese Maxey",
+                        "jersey": "0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "athlete": {
+                        "id": "4594268",
+                        "displayName": "Anthony Edwards",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "leaders": [
+                    {
+                      "displayValue": "2",
+                      "athlete": {
+                        "id": "4594268",
+                        "displayName": "Anthony Edwards",
+                        "jersey": "5"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "leaders": [
+                    {
+                      "displayValue": "9 PTS, 3 STL",
+                      "athlete": {
+                        "id": "4431678",
+                        "displayName": "Tyrese Maxey",
+                        "jersey": "0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
