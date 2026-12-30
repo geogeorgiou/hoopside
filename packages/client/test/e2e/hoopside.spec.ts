@@ -191,3 +191,23 @@ test('every screen says how old the league is', async ({ page }) => {
   await page.getByRole('link', { name: 'Agent', exact: true }).click()
   await expect(age).toBeVisible()
 })
+
+test('a fan asks from an address without HTTPS', async ({ page }) => {
+  await page.addInitScript(() => {
+    Reflect.deleteProperty(Crypto.prototype, 'randomUUID')
+  })
+  await page.goto('/agent')
+  const question = page.getByRole('button', {
+    name: 'Who leads the league in assists?',
+  })
+  const answer = page
+    .getByRole('log')
+    .getByRole('heading', { name: /Nikola Jokić leads with 8.9/ })
+  await question.click()
+  await expect(answer).toBeVisible()
+
+  await page.getByRole('button', { name: /^Clear/ }).click()
+  await expect(answer).toBeHidden()
+  await question.click()
+  await expect(answer).toBeVisible()
+})
