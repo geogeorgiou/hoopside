@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted. How much is loaded was changed by [ADR 4](./0004-the-league-holds-the-whole-season.md).
+Accepted. How much is loaded was changed by [ADR 4](./0004-the-league-holds-the-whole-season.md), and where it runs by [ADR 6](./0006-hoopside-runs-on-vercel.md).
 
 ## Context
 
