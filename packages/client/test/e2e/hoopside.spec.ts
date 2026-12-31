@@ -172,6 +172,23 @@ test('an answer comes into view on a phone, and fits it', async ({ page }) => {
   expect(overflow).toBe(0)
 })
 
+test('a long next question wraps on a phone', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 })
+  await page.goto('/agent')
+  await page
+    .getByLabel('Your question')
+    .fill('Compare the Suns and the Warriors')
+  await page.getByLabel('Your question').press('Enter')
+  const answers = page.getByRole('log')
+  const next = answers.getByRole('button', { name: /^What happened when/ })
+  await next.scrollIntoViewIfNeeded()
+  await expect(next).toBeInViewport({ ratio: 1 })
+  const overflow = await next
+    .locator('..')
+    .evaluate((row) => row.scrollWidth - row.clientWidth)
+  expect(overflow).toBe(0)
+})
+
 test('a link to scores that are gone says so, and shows the latest day', async ({
   page,
 }) => {

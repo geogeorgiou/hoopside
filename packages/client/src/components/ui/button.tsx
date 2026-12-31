@@ -5,7 +5,7 @@ import { Slot } from 'radix-ui'
 import type { ComponentProps } from 'react'
 
 const buttonVariants = cva(
-  'inline-flex shrink-0 items-center justify-center gap-2 transition-colors disabled:pointer-events-none disabled:opacity-50',
+  'inline-flex max-w-full shrink-0 items-center justify-center gap-2 text-left wrap-anywhere transition-colors disabled:pointer-events-none disabled:opacity-50',
   {
     variants: {
       variant: {
@@ -13,11 +13,11 @@ const buttonVariants = cva(
           'rounded-full bg-primary font-bold text-primary-foreground hover:bg-primary/85',
         outline:
           'rounded-full border border-edge font-bold text-foreground hover:bg-accent',
-        link: 'justify-start rounded-sm text-left leading-snug font-medium text-link hover:underline',
+        link: 'justify-start rounded-sm leading-snug font-medium text-link hover:underline',
       },
       size: {
-        default: 'min-h-11 px-5',
-        lg: 'min-h-12 px-7 text-lg',
+        default: 'min-h-11 px-5 py-2',
+        lg: 'min-h-12 px-7 py-2 text-lg',
         text: 'min-h-11 px-0',
       },
     },
