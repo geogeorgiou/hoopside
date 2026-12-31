@@ -6,6 +6,7 @@ dist/
 .output/
 .nitro/
 .tanstack/
+.vercel/
 
 # misc
 .DS_Store

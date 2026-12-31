@@ -100,6 +100,21 @@ docs/constraints.md  reasons the code can't carry itself
 
 Before the first `pnpm test:e2e`: `pnpm --filter @hoopside/client exec playwright install chromium`.
 
+## Deploy
+
+HoopSide runs on [Vercel](https://vercel.com). [ADR 6](./docs/adr/0006-hoopside-runs-on-vercel.md) has the reasons.
+
+1. Import the repo in Vercel and set **Root Directory** to `packages/client`. `vercel.json` there does the rest.
+2. Add the environment variables below before the first deployment. A later change needs a redeployment.
+3. In the project's **Firewall**, add a rate limit on paths starting with `/api/copilotkit`: 20 requests a minute per IP address.
+
+| Variable                        | Environments        | Value                                                                  |
+| ------------------------------- | ------------------- | ---------------------------------------------------------------------- |
+| `GOOGLE_API_KEY`                | Production          | A Gemini key of its own, as a **Secret**. Previews use the demo model. |
+| `COPILOTKIT_TELEMETRY_DISABLED` | Production, Preview | `true`. The build sets it for itself only, not for the running server. |
+
+`GEMINI_MODEL` and `LEAGUE_SOURCE` are optional, as they are locally. Never give a variable a `VITE_` prefix: that would ship it to the browser.
+
 ## License
 
 [MIT](./LICENSE) © 2026 Georgios Georgiou.

@@ -1,3 +1,4 @@
+import { randomUUID } from '@ag-ui/client'
 import {
   CopilotKitProvider,
   useAgent,
@@ -50,7 +51,7 @@ function HoopSideProvider({ children }: { children: ReactNode }) {
     if (!isReady || !waiting) return
     setWaiting(undefined)
     agent.addMessage({
-      id: crypto.randomUUID(),
+      id: randomUUID(),
       role: 'user',
       content: waiting,
     })
@@ -79,7 +80,7 @@ function HoopSideProvider({ children }: { children: ReactNode }) {
     stop: () => copilotkit.stopAgent({ agent }),
     clear: () => {
       if (busy) return
-      agent.threadId = crypto.randomUUID()
+      agent.threadId = randomUUID()
       agent.setMessages([])
       setFailed(false)
     },
